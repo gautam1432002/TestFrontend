@@ -1,0 +1,71 @@
+﻿[96msrc/components/admin/DistributeTab.tsx[0m:[93m2[0m:[93m27[0m - [91merror[0m[90m TS6133: [0m'Download' is declared but its value is never read.
+
+[7m2[0m import { Send, RefreshCw, Download, Check, AlertCircle } from 'lucide-react';
+[7m [0m [91m                          ~~~~~~~~[0m
+
+[96msrc/components/admin/DistributeTab.tsx[0m:[93m2[0m:[93m37[0m - [91merror[0m[90m TS6133: [0m'Check' is declared but its value is never read.
+
+[7m2[0m import { Send, RefreshCw, Download, Check, AlertCircle } from 'lucide-react';
+[7m [0m [91m                                    ~~~~~[0m
+
+[96msrc/components/admin/EventsTab.tsx[0m:[93m10[0m:[93m19[0m - [91merror[0m[90m TS2352: [0mConversion of type 'typeof import("C:/Users/hp/Desktop/Test/taarunyam/node_modules/lucide-react/dist/lucide-react")' to type 'Record<string, ComponentType<{ className?: string | undefined; }>>' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Property 'Icon' is incompatible with index signature.
+    Type 'ForwardRefExoticComponent<Omit<IconComponentProps, "ref"> & RefAttributes<SVGSVGElement>>' is not comparable to type 'ComponentType<{ className?: string | undefined; }>'.
+      Type 'ForwardRefExoticComponent<Omit<IconComponentProps, "ref"> & RefAttributes<SVGSVGElement>>' is not comparable to type 'FunctionComponent<{ className?: string | undefined; }>'.
+        Types of parameters 'props' and 'props' are incompatible.
+          Type '{ className?: string | undefined; }' is not comparable to type 'Omit<IconComponentProps, "ref"> & RefAttributes<SVGSVGElement>'.
+            Property 'iconNode' is missing in type '{ className?: string | undefined; }' but required in type 'Omit<IconComponentProps, "ref">'.
+
+[7m10[0m     const Icon = (LucideIcons as Record<string, React.ComponentType<{ className?: string }>>)[iconName];
+[7m  [0m [91m                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  [96mnode_modules/lucide-react/dist/lucide-react.d.ts[0m:[93m21600[0m:[93m5[0m
+    [7m21600[0m     iconNode: IconNode;
+    [7m     [0m [96m    ~~~~~~~~[0m
+    'iconNode' is declared here.
+
+[96msrc/components/modals/EventDetailModal.tsx[0m:[93m8[0m:[93m19[0m - [91merror[0m[90m TS2352: [0mConversion of type 'typeof import("C:/Users/hp/Desktop/Test/taarunyam/node_modules/lucide-react/dist/lucide-react")' to type 'Record<string, ComponentType<{ className?: string | undefined; }>>' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Property 'Icon' is incompatible with index signature.
+    Type 'ForwardRefExoticComponent<Omit<IconComponentProps, "ref"> & RefAttributes<SVGSVGElement>>' is not comparable to type 'ComponentType<{ className?: string | undefined; }>'.
+      Type 'ForwardRefExoticComponent<Omit<IconComponentProps, "ref"> & RefAttributes<SVGSVGElement>>' is not comparable to type 'FunctionComponent<{ className?: string | undefined; }>'.
+        Types of parameters 'props' and 'props' are incompatible.
+          Type '{ className?: string | undefined; }' is not comparable to type 'Omit<IconComponentProps, "ref"> & RefAttributes<SVGSVGElement>'.
+            Property 'iconNode' is missing in type '{ className?: string | undefined; }' but required in type 'Omit<IconComponentProps, "ref">'.
+
+[7m8[0m     const Icon = (LucideIcons as Record<string, React.ComponentType<{ className?: string }>>)[iconName];
+[7m [0m [91m                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  [96mnode_modules/lucide-react/dist/lucide-react.d.ts[0m:[93m21600[0m:[93m5[0m
+    [7m21600[0m     iconNode: IconNode;
+    [7m     [0m [96m    ~~~~~~~~[0m
+    'iconNode' is declared here.
+
+[96msrc/components/public/EventCard.tsx[0m:[93m13[0m:[93m19[0m - [91merror[0m[90m TS2352: [0mConversion of type 'typeof import("C:/Users/hp/Desktop/Test/taarunyam/node_modules/lucide-react/dist/lucide-react")' to type 'Record<string, ComponentType<{ className?: string | undefined; }>>' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Property 'Icon' is incompatible with index signature.
+    Type 'ForwardRefExoticComponent<Omit<IconComponentProps, "ref"> & RefAttributes<SVGSVGElement>>' is not comparable to type 'ComponentType<{ className?: string | undefined; }>'.
+      Type 'ForwardRefExoticComponent<Omit<IconComponentProps, "ref"> & RefAttributes<SVGSVGElement>>' is not comparable to type 'FunctionComponent<{ className?: string | undefined; }>'.
+        Types of parameters 'props' and 'props' are incompatible.
+          Type '{ className?: string | undefined; }' is not comparable to type 'Omit<IconComponentProps, "ref"> & RefAttributes<SVGSVGElement>'.
+            Property 'iconNode' is missing in type '{ className?: string | undefined; }' but required in type 'Omit<IconComponentProps, "ref">'.
+
+[7m13[0m     const Icon = (LucideIcons as Record<string, React.ComponentType<{ className?: string }>>)[iconName];
+[7m  [0m [91m                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  [96mnode_modules/lucide-react/dist/lucide-react.d.ts[0m:[93m21600[0m:[93m5[0m
+    [7m21600[0m     iconNode: IconNode;
+    [7m     [0m [96m    ~~~~~~~~[0m
+    'iconNode' is declared here.
+
+[96msrc/utils/participantReportPdf.ts[0m:[93m14[0m:[93m39[0m - [91merror[0m[90m TS2339: [0mProperty 'getNumberOfPages' does not exist on type '{ events: PubSub; scaleFactor: number; pageSize: { width: number; getWidth: () => number; height: number; getHeight: () => number; }; pages: number[]; getEncryptor(objectId: number): (data: string) => string; }'.
+
+[7m14[0m         doc.text(`Page ${doc.internal.getNumberOfPages()}`, 195, 287, { align: 'right' });
+[7m  [0m [91m                                      ~~~~~~~~~~~~~~~~[0m
+
+[96msrc/utils/participantReportPdf.ts[0m:[93m283[0m:[93m43[0m - [91merror[0m[90m TS2339: [0mProperty 'getNumberOfPages' does not exist on type '{ events: PubSub; scaleFactor: number; pageSize: { width: number; getWidth: () => number; height: number; getHeight: () => number; }; pages: number[]; getEncryptor(objectId: number): (data: string) => string; }'.
+
+[7m283[0m     doc.text(`Total Pages: ${doc.internal.getNumberOfPages()}`, 105, 150, { align: 'center' });
+[7m   [0m [91m                                          ~~~~~~~~~~~~~~~~[0m
+
+
+Found 7 errors.
+
